@@ -24,6 +24,17 @@
 | [03_views.sql](sql/03_views.sql) | 운영 조회용 뷰 21개 |
 | [04_examples.sql](sql/04_examples.sql) | 업무 조회 예제와 개설 일정 중복 검증 |
 
+## 설계·발표 자료
+
+| 자료 | 내용 |
+| --- | --- |
+| [요구분석서](docs/1.%20%EC%9A%94%EA%B5%AC%EB%B6%84%EC%84%9D%EC%84%9C/%EC%B5%9C%EC%A2%85_%EC%9A%94%EA%B5%AC%EB%B6%84%EC%84%9D%EC%84%9C.pdf) · [전체 순서도](docs/2.%20%EC%88%9C%EC%84%9C%EB%8F%84/%EC%B5%9C%EC%A2%85_%EC%A0%84%EC%B2%B4%20%EC%88%9C%EC%84%9C%EB%8F%84.png) | 관리자·교사·교육생의 업무 흐름 |
+| [최종 ERD](docs/3.%20ERD/%EC%B5%9C%EC%A2%85_ERD.pdf) · [테이블 정의서](docs/4.%20%ED%85%8C%EC%9D%B4%EB%B8%94%20%EC%A0%95%EC%9D%98%EC%84%9C%28DDL%29/%EC%B5%9C%EC%A2%85_DDL_%ED%85%8C%EC%9D%B4%EB%B8%94%20%EC%A0%95%EC%9D%98%EC%84%9C.pdf) | 테이블 구조와 무결성 제약 |
+| [DB 객체 정의서](docs/7.%20%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8%20%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%28PLSQL%29/%EC%B5%9C%EC%A2%85_DB%20Object%20%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%28PL-SQL%29.pdf) | 출결, 성적, 수료율 등 운영 조회 뷰 |
+| [팀 발표 자료](docs/8.%20%EB%B0%9C%ED%91%9C%20PPT/%EC%B5%9C%EC%A2%85_2%EC%A1%B0_%EB%B0%9C%ED%91%9C_%EA%B3%B5%EA%B0%9C%EC%9A%A9.pdf) · [포트폴리오 요약](docs/9.%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%EC%B5%9C%EC%A2%85%20%EC%9A%94%EC%95%BD%EB%B3%B8_%EA%B3%B5%EA%B0%9C%EC%9A%A9.pdf) | 설계 결과와 구현 요약 |
+
+발표 자료와 요약본은 교육생 조회 화면을 가린 공개용 PDF입니다. 실행 예제는 아래 `sql/` 경로의 가상 데이터를 사용합니다.
+
 ## 실행
 
 Oracle 21c XE의 빈 실습 스키마에 연결한 뒤 SQL Developer의 스크립트 실행(F5) 또는 SQL*Plus에서 아래 순서로 실행합니다.
